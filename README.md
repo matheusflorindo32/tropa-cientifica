@@ -1,48 +1,46 @@
-# 🤖 Tropa Científica
+# Tropa Científica
 
-**Automação inteligente. Agentes autônomos. Tecnologia operacional.**
+**Tecnologia, inteligência artificial e comunicação científica aplicada.**
 
----
+[![Site](https://img.shields.io/badge/ABRIR%20PORTFÓLIO-tropacientifica.com-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=111827)](https://www.tropacientifica.com)
+[![Implementação](https://img.shields.io/badge/VER%20CÓDIGO-responsive--realm--app-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matheusflorindo32/responsive-realm-app)
 
-## O que é?
+## O que é
 
-A **Tropa Científica** é o braço tecnológico do ecossistema Núcleo Tático. Aqui desenvolvemos:
+A **Tropa Científica** é a marca autoral e o portfólio de Matheus Florindo de Deus para projetos que conectam desenvolvimento de software, IA, dados, ciência, educação e experiência operacional.
 
-- 🤖 **Agentes de IA** — Assistentes inteligentes para concursos, primeiros socorros e treino
-- ⚙️ **Automação** — Sistemas que rodam 24h monitorando editais, diretrizes médicas e oportunidades
-- 🌐 **Sites e plataformas** — Landing pages, SaaS, marketplaces digitais
-- 🔧 **Ferramentas internas** — Scripts, pipelines, robôs de produção de conteúdo
+Este repositório funciona como **hub institucional da marca**. A implementação do site publicado está documentada no repositório [responsive-realm-app](https://github.com/matheusflorindo32/responsive-realm-app).
 
----
+## Produto publicado
 
-## Projetos Ativos
+O site https://www.tropacientifica.com apresenta uma experiência visual autoral com:
 
-| Projeto | Descrição | Status |
-|---------|-----------|--------|
-| Kimi Claw | Agente principal NT (OpenClaw) | 🟢 Online |
-| Relatório Inteligência Diária | 3x ao dia, 4 nichos | 🟢 Ativo |
-| MCP Acadêmico | Pipeline bibliográfico ABNT + PostgreSQL | 🟡 Em construção |
-| Monitoramento Tático-Médico | CoTCCC, C-TECC, AHA, SENASP | 🟢 Ativo |
+- React e TypeScript;
+- Three.js e React Three Fiber;
+- Framer Motion e GSAP;
+- Supabase;
+- experiência 3D e interação orientada por scroll;
+- estudos de caso, produção científica e produtos digitais.
 
----
+## Frentes de atuação
 
-## Stack Tecnológica
+- aplicações web e produtos digitais;
+- IA generativa, agentes e automações;
+- visualização, dashboards e análise de dados;
+- experiências 3D, motion e engenharia visual;
+- comunicação científica;
+- tecnologia aplicada à educação, saúde e segurança pública.
 
-- **LLM:** Kimi K2.5 (Moonshot AI)
-- **Runtime:** OpenClaw
-- **Banco:** PostgreSQL 16 + pgvector
-- **Framework:** FastAPI, Next.js
-- **Automação:** Cron, n8n (futuro)
-- **Deploy:** VPS + GitHub Actions
+## Ecossistema relacionado
 
----
+| Frente | Projeto |
+|---|---|
+| Educação e concursos | [Núcleo Tático](https://www.nucleotatico.com) |
+| Preparação física | [Apex Ops](https://github.com/matheusflorindo32/apex-ops) |
+| APH e primeiros socorros | [Primeiros Socorros NT](https://github.com/matheusflorindo32/primeiros-socorros-nt) |
+| Monitoramento de agentes | [NT Command Center](https://github.com/matheusflorindo32/nt-command-center) |
 
-## Repositórios Relacionados
+## Responsável
 
-- [Núcleo Tático](https://github.com/matheusflorindo32/nucleo-tatico) — Concursos e cursos
-- [Apex Ops](https://github.com/matheusflorindo32/apex-ops) — Treino físico e TAF
-- [Primeiros Socorros NT](https://github.com/matheusflorindo32/primeiros-socorros-nt) — APH e SBV
-
----
-
-**NÃO NEGOCIE COM SUA MENTE!** 🎖️
+**Matheus Florindo de Deus**  
+Product Architect & Full-Stack Builder • Pesquisador CEFD/UFES • Segurança Pública
